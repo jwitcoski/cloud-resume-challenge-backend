@@ -97,9 +97,12 @@ def build_document():
         "Geographic Information Systems (GIS) developer with more than 15 years of experience designing, "
         "building, and supporting enterprise geospatial applications for federal agencies and regulated industries. "
         "Skilled in Esri ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, Python, R, JavaScript, Structured Query "
-        "Language (SQL), SQL Server, PostgreSQL/PostGIS, REST application programming interfaces (APIs), and "
-        "automated extract-transform-load (ETL) workflows. Experience includes public health surveillance mapping, "
-        "utility GIS migration, and census geography production.",
+        "Language (SQL), SQL Server, PostgreSQL/PostGIS, Databricks, REST application programming interfaces (APIs), and "
+        "automated extract-transform-load (ETL) workflows. Current work for the U.S. Postal Inspection Service "
+        "(USPIS) includes ArcGIS Enterprise administration and upgrades, custom ArcGIS Pro tools, Databricks "
+        "geospatial workflows, investigative dashboards, and GIS training. Prior experience includes public health "
+        "surveillance mapping, utility GIS migration, census geography production, and emergency management support "
+        "for the Department of Homeland Security (DHS).",
         space_after=4,
     )
 
@@ -109,13 +112,14 @@ def build_document():
         doc,
         "Geospatial Engineer",
         [
-            "Employer: INCATech | Location: Reston, Virginia",
+            "Employer: INCATech (U.S. Postal Inspection Service; Esri subcontract) | Location: Merrifield, Virginia",
             "Dates: 07/2026 – Present | Hours per week: 40 | Supervisor: Available upon request | May contact: Yes",
         ],
         [
-            "Design, build, and maintain enterprise geodatabases and geospatial workflows with ArcGIS Enterprise, ArcGIS Online, and ArcGIS Pro in support of Intelligence Community and U.S. Postal Inspection Service (USPIS) law-enforcement missions.",
-            "Automate spatial analysis, data validation, and extract-transform-load (ETL) workflows with Python and SQL across Oracle, SQL Server, and PostgreSQL.",
-            "Produce web maps and visualizations, and support GIS users with troubleshooting, migrations, and documentation.",
+            "Administer the USPIS ArcGIS Enterprise environment, including the 11.5 to 12.1 server upgrade, test Web Adaptor repair, Portal account administration, and hands-on case-mapping support for investigators.",
+            "Design and release a custom ArcGIS Pro add-in in Visual Studio 2022 that connects securely to Databricks and supports case setup, Portal layers, proximity analysis, telecommunications record mapping, batch geocoding, postal address lookup, reverse ZIP-11 lookup, and collection-route lookup.",
+            "Build Databricks and Python workflows that reverse-geocoded more than 300,000 ZIP-11 codes for an active case, assigned ZIP-11 to 7,997 absentee-ballot locations, and queried Global Positioning System (GPS) datasets by area and time window for investigative support.",
+            "Train USPIS staff on ArcGIS, including two sessions of 30 to 60 employees and a self-paced StoryMap collection, and build investigative dashboards and Portal layers with standardized dates and ZIP filters.",
         ],
     )
 
@@ -155,8 +159,8 @@ def build_document():
             "Dates: 10/2025 – Present | Hours per week: 15 | Supervisor: Self | May contact: Yes",
         ],
         [
-            "Build ArcGIS-connected web tools and Python pipelines for map editing, validation, and data extraction.",
-            "Deliver Global Ski Atlas (3,000+ ski areas) as a public web mapping application with automated ETL.",
+            "Operate Global Ski Atlas as a public web map, wiki, and playable 3D ski experience, with OpenStreetMap and elevation pipelines that publish GeoParquet datasets.",
+            "Host a multiplayer ski game on a home server and collect rider answers on resort amenities, passes, and AI-written essays into a DynamoDB database used to verify AI search results.",
         ],
     )
 
@@ -168,7 +172,7 @@ def build_document():
             "Dates: 05/2021 – 03/2022 | Hours per week: 40 | Supervisor: Available upon request | May contact: Yes",
         ],
         [
-            "Migrated large utility GIS datasets to cloud-hosted ArcGIS Enterprise using Python and SQL.",
+            "Migrated large utility GIS datasets to Azure-hosted ArcGIS Enterprise using Python and SQL.",
             "Led Agile delivery of migration milestones and spatial data quality checks.",
         ],
     )
@@ -204,11 +208,11 @@ def build_document():
         doc,
         "Geospatial Analyst",
         [
-            "Employer: Booz Allen Hamilton (DHS/FEMA) | Location: Philadelphia, Pennsylvania and Arlington, Virginia",
+            "Employer: Booz Allen Hamilton (DHS) | Location: Philadelphia, Pennsylvania and Arlington, Virginia",
             "Dates: 10/2009 – 05/2014 | Hours per week: 40 | Supervisor: Available upon request | May contact: Yes",
         ],
         [
-            "Built maps, spatial analysis workflows, and web GIS tools for FEMA and DHS disaster response operations.",
+            "Built maps, spatial analysis workflows, and web GIS tools for DHS disaster response operations.",
             "Supported situational awareness and decision-making during major disaster events.",
         ],
     )
@@ -240,9 +244,9 @@ def build_document():
     add_section_header(doc, "Technical Skills")
     add_body(
         doc,
-        "ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, ArcGIS API for JavaScript, Spatial Analyst, Python, R, "
-        "JavaScript, SQL, SQL Server, PostgreSQL/PostGIS, GeoParquet, PMTiles, REST APIs, web services, AWS, Azure, "
-        "Docker, Jenkins, GitLab, continuous integration/continuous delivery (CI/CD), React, Power BI, Agile/Scrum",
+        "ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, ArcGIS Pro SDK, ArcGIS API for JavaScript, Spatial Analyst, Python, R, "
+        "JavaScript, SQL, SQL Server, PostgreSQL/PostGIS, Databricks, DynamoDB, GeoParquet, PMTiles, REST APIs, web services, "
+        "Visual Studio, AWS, Azure, Docker, Jenkins, GitLab, continuous integration/continuous delivery (CI/CD), React, Power BI, Qlik, Agile/Scrum",
         space_after=0,
     )
 

@@ -8,7 +8,7 @@
 
 ## SUMMARY OF QUALIFICATIONS
 
-Geographic Information Systems (GIS) developer with more than 15 years of experience designing, building, and supporting enterprise geospatial applications for federal agencies and regulated industries. Skilled in Esri ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, Python, R, JavaScript, Structured Query Language (SQL), SQL Server, PostgreSQL/PostGIS, REST application programming interfaces (APIs), and automated extract-transform-load (ETL) workflows. Experience includes public health surveillance mapping, utility GIS migration, census geography production, and emergency management support for the Department of Homeland Security (DHS).
+Geographic Information Systems (GIS) developer with more than 15 years of experience designing, building, and supporting enterprise geospatial applications for federal agencies and regulated industries. Skilled in Esri ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, Python, R, JavaScript, Structured Query Language (SQL), SQL Server, PostgreSQL/PostGIS, Databricks, REST application programming interfaces (APIs), and automated extract-transform-load (ETL) workflows. Current work for the U.S. Postal Inspection Service (USPIS) includes ArcGIS Enterprise administration and upgrades, custom ArcGIS Pro tools, Databricks geospatial workflows, investigative dashboards, and GIS training. Prior experience includes public health surveillance mapping, utility GIS migration, census geography production, and emergency management support for the Department of Homeland Security (DHS).
 
 ---
 
@@ -16,38 +16,40 @@ Geographic Information Systems (GIS) developer with more than 15 years of experi
 
 ### Geospatial Engineer
 
-**Employer:** INCATech  
-**Location:** Reston, Virginia  
+**Employer:** INCATech (U.S. Postal Inspection Service; Esri subcontract)  
+**Location:** Merrifield, Virginia  
 **Dates:** 07/2026 – Present  
 **Hours per week:** 40  
 **Supervisor:** Available upon request | May contact: Yes
 
-- Design, build, and maintain enterprise geodatabases and geospatial workflows with ArcGIS Enterprise, ArcGIS Online, and ArcGIS Pro in support of Intelligence Community and U.S. Postal Inspection Service (USPIS) law-enforcement missions.
-- Automate spatial analysis, data validation, and extract-transform-load (ETL) workflows with Python and SQL across Oracle, SQL Server, and PostgreSQL.
-- Produce web maps and visualizations, and support GIS users with troubleshooting, migrations, and documentation.
+- Administer the USPIS ArcGIS Enterprise environment, including the 11.5 to 12.1 server upgrade, test Web Adaptor repair, Portal account administration, and hands-on case-mapping support for investigators.
+- Design and release a custom ArcGIS Pro add-in in Visual Studio 2022 that connects securely to Databricks and supports case setup, Portal layers, proximity analysis, telecommunications record mapping, batch geocoding, postal address lookup, reverse ZIP-11 lookup, and collection-route lookup.
+- Build Databricks and Python workflows that reverse-geocoded more than 300,000 ZIP-11 codes for an active case, assigned ZIP-11 to 7,997 absentee-ballot locations, and queried Global Positioning System (GPS) datasets by area and time window for investigative support.
+- Train USPIS staff on ArcGIS, including two sessions of 30 to 60 employees and a self-paced StoryMap collection, and build investigative dashboards and Portal layers with standardized dates and ZIP filters.
 
 ### Geographer
 
 **Employer:** DRT Strategies (Centers for Disease Control and Prevention)  
 **Location:** Remote  
-**Dates:** 2024 – 2026  
+**Dates:** 09/2024 – 07/2026  
 **Hours per week:** 40  
 **Supervisor:** Available upon request | May contact: Yes
 
 - Develop web mapping applications and dashboards using ArcGIS Enterprise, JavaScript, React, and Power BI for Centers for Disease Control and Prevention (CDC) public health surveillance programs.
 - Use R and Python to build PMTiles and GeoParquet datasets that feed dashboards and web maps.
 - Build SQL Server and PostgreSQL/PostGIS databases and Python/SQL ETL pipelines for recurring geospatial updates.
-- Support CDC teams on enterprise GIS standards, automation, and application maintenance.
 
 ### Geographer
 
 **Employer:** Centers for Disease Control and Prevention  
 **Location:** Remote  
-**Dates:** 03/2022 – 2024  
+**Dates:** 03/2022 – 09/2024  
 **Hours per week:** 40  
 **Supervisor:** Available upon request | May contact: Yes
 
-- Same CDC Geographer role as a federal employee: surveillance web maps, dashboards, and geospatial ETL with ArcGIS Enterprise, Python, and SQL.
+- Developed web mapping applications and dashboards using ArcGIS Enterprise, JavaScript, React, and Power BI for CDC public health surveillance programs.
+- Built R and Python workflows producing PMTiles and GeoParquet datasets for dashboards and web maps.
+- Built SQL Server and PostgreSQL/PostGIS databases and Python/SQL ETL pipelines for recurring geospatial updates.
 
 ### Founder
 
@@ -57,8 +59,8 @@ Geographic Information Systems (GIS) developer with more than 15 years of experi
 **Hours per week:** 15  
 **Supervisor:** Self | May contact: Yes
 
-- Build ArcGIS-connected web tools and Python pipelines for map editing, validation, and data extraction.
-- Deliver Global Ski Atlas (3,000+ ski areas) as a public web mapping application with automated ETL.
+- Operate Global Ski Atlas as a public web map, wiki, and playable 3D ski experience, with OpenStreetMap and elevation pipelines that publish GeoParquet datasets.
+- Host a multiplayer ski game on a home server and collect rider answers on resort amenities, passes, and AI-written essays into a DynamoDB database used to verify AI search results.
 
 ### GIS Data Engineer and Scrum Master
 
@@ -103,7 +105,7 @@ Geographic Information Systems (GIS) developer with more than 15 years of experi
 **Supervisor:** Available upon request | May contact: Yes
 
 - Built maps, spatial analysis workflows, and web GIS tools for DHS disaster response operations.
-- Supported disaster operations with maps and spatial analysis.
+- Supported situational awareness and decision-making during major disaster events.
 
 ### Earlier GIS Roles (2007 – 2009)
 
@@ -130,4 +132,4 @@ Geographic Information Systems (GIS) developer with more than 15 years of experi
 
 ## TECHNICAL SKILLS
 
-ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, ArcGIS API for JavaScript, Spatial Analyst, Python, R, JavaScript, SQL, SQL Server, PostgreSQL/PostGIS, GeoParquet, PMTiles, REST APIs, web services, AWS, Azure, Docker, Jenkins, GitLab, continuous integration/continuous delivery (CI/CD), React, Power BI, Agile/Scrum
+ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, ArcGIS Pro SDK, ArcGIS API for JavaScript, Spatial Analyst, Python, R, JavaScript, SQL, SQL Server, PostgreSQL/PostGIS, Databricks, DynamoDB, GeoParquet, PMTiles, REST APIs, web services, Visual Studio, AWS, Azure, Docker, Jenkins, GitLab, continuous integration/continuous delivery (CI/CD), React, Power BI, Qlik, Agile/Scrum

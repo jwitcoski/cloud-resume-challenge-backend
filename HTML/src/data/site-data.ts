@@ -15,13 +15,14 @@ export const experienceData = [
     {
         initials: "INCA",
         role: "Geospatial Engineer | INCATech",
-        location: "Reston, VA",
+        location: "Merrifield, VA",
         startYear: "07/2026",
         endYear: "Present",
         bulletPoints: [
-            "Design, build, and maintain enterprise geodatabases and geospatial workflows with ArcGIS Enterprise, Online, and Desktop for IC and USPIS missions",
-            "Automate spatial analysis, data validation, and ETL with Python and SQL across Oracle, SQL Server, and PostgreSQL",
-            "Produce web maps and visualizations, and support GIS users with troubleshooting, migrations, and documentation"
+            "Administer the USPIS ArcGIS Enterprise environment, including the 11.5 to 12.1 upgrade, Portal administration, and investigator mapping support",
+            "Build a custom ArcGIS Pro add-in connected to Databricks for geocoding, proximity analysis, postal lookup, and collection-route mapping",
+            "Build Databricks and Python workflows for ZIP-11 assignment, reverse geocoding, and GPS queries by area and time window",
+            "Train USPIS staff on ArcGIS and publish investigative dashboards and Portal layers with standardized dates and ZIP filters"
         ]
     },
     {
@@ -31,8 +32,8 @@ export const experienceData = [
         startYear: "2025",
         endYear: "Present",
         bulletPoints: [
-            "Build ArcGIS-connected web tools and Python pipelines for map editing, validation, and data extraction",
-            "Ship Global Ski Atlas (3,000+ ski areas) as a live MapTiler web map with automated ETL"
+            "Operate Global Ski Atlas as a public web map, wiki, and playable 3D ski experience, with OpenStreetMap and elevation pipelines that publish GeoParquet datasets",
+            "Host a multiplayer ski game on a home server and collect rider answers on resort amenities, passes, and AI-written essays into a DynamoDB database used to verify AI search results"
         ]
     },
     {
@@ -66,7 +67,7 @@ export const experienceData = [
         startYear: "2021",
         endYear: "2022",
         bulletPoints: [
-            "Migrated large utility GIS datasets to cloud-hosted ArcGIS Enterprise using Python and SQL",
+            "Migrated large utility GIS datasets to Azure-hosted ArcGIS Enterprise using Python and SQL",
             "Led Agile delivery of migration milestones and spatial data quality checks"
         ]
     },
@@ -94,12 +95,12 @@ export const experienceData = [
     },
     {
         initials: "BAH",
-        role: "Geospatial Analyst | Booz Allen Hamilton (DHS/FEMA)",
+        role: "Geospatial Analyst | Booz Allen Hamilton (DHS)",
         location: "Philadelphia, PA & Arlington, VA",
         startYear: "2009",
         endYear: "2014",
         bulletPoints: [
-            "Built maps, spatial analysis workflows, and web GIS tools for FEMA and DHS disaster response",
+            "Built maps, spatial analysis workflows, and web GIS tools for DHS disaster response",
             "Supported situational awareness and decision-making during major disaster operations"
         ]
     },
@@ -116,9 +117,9 @@ export const educationData = [
 export const cloudWork = [
     {
         title: "Global Ski Atlas",
-        description: "Live ski-resort product on AWS — Step Functions, Lambda, DynamoDB, and S3 feeding a MapTiler web map.",
-        outcome: "Production serverless GIS backend keeps 3,000+ ski areas current via automated ETL instead of hand-edited layers.",
-        roles: ["AWS", "Step Functions", "Lambda", "DynamoDB", "Python ETL"],
+        description: "Public ski map, wiki, and playable 3D resorts on AWS, plus a home-server multiplayer game and a DynamoDB store of rider answers.",
+        outcome: "Riders confirm amenities, passes, and AI-written essays; those answers verify AI search results while GeoParquet pipelines keep resort data current.",
+        roles: ["AWS", "DynamoDB", "GeoParquet", "Python ETL", "Multiplayer"],
         image: "/images/feature-work/feature-img-1.jpg",
         url: "https://globalskiatlas.com"
     },

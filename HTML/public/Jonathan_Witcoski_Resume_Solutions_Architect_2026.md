@@ -3,7 +3,7 @@
 **Email:** jwitcoski@gmail.com | **Phone:** (570) 582-3933 | **LinkedIn:** linkedin.com/in/jonathanwitcoski/  
 **Location:** Washington, DC metropolitan area | **Work authorization:** U.S. citizen | **Availability:** Immediate
 
-Enterprise technology professional with 18+ years translating business and operational requirements into implementable geospatial and cloud solutions for federal agencies and regulated industries. Experienced leading discovery through delivery: refining scope with stakeholders, evaluating platform and tooling trade-offs, guiding architecture decisions, and coordinating cross-functional implementation. Background includes CDC public health systems, utility cloud migration, census production platforms, and DHS emergency operations support in the National Capital Region.
+Enterprise technology professional with 15+ years translating business and operational requirements into implementable geospatial and cloud solutions for federal agencies and regulated industries. Experienced leading discovery through delivery: refining scope with stakeholders, evaluating platform and tooling trade-offs, guiding architecture decisions, and coordinating cross-functional implementation. Current work supports U.S. Postal Inspection Service (USPIS) ArcGIS Enterprise, Databricks workflows, and investigator mapping. Prior background includes CDC public health systems, utility cloud migration, census production platforms, and DHS emergency operations support in the National Capital Region.
 
 ## CORE COMPETENCIES
 
@@ -17,6 +17,15 @@ Solution design & requirements analysis · Build vs. buy and platform evaluation
 **Collaboration & delivery:** Agile/Scrum, Power BI, React, technical documentation, executive and program-level briefings
 
 ## PROFESSIONAL EXPERIENCE
+
+### Geospatial Engineer | INCATech
+
+Merrifield, VA | July 2026 – Present
+
+- Administer USPIS ArcGIS Enterprise, including the 11.5 to 12.1 upgrade, Portal administration, and investigator mapping support.
+- Design architecture for a custom ArcGIS Pro add-in that connects securely to Databricks for geocoding, proximity analysis, and investigative lookup workflows.
+- Build Databricks and Python pipelines for ZIP-11 assignment, reverse geocoding, and GPS queries used in operational analysis.
+- Train USPIS staff and deliver dashboards and Portal layers that make investigative datasets easier to filter, share, and maintain.
 
 ### Geographer | DRT Strategies (Centers for Disease Control and Prevention)
 
@@ -39,8 +48,8 @@ Remote | March 2022 – September 2024
 
 Remote | October 2025 – Present
 
-- Define solution approaches for ArcGIS-connected web tools and Python pipelines supporting map editing, validation, and extraction workflows.
-- Deliver Global Ski Atlas (3,000+ ski areas) as a production web mapping platform with automated ETL and AWS-hosted architecture.
+- Operate Global Ski Atlas as a public map, wiki, and playable 3D ski experience, with OpenStreetMap and elevation pipelines publishing GeoParquet datasets.
+- Host a multiplayer ski game on a home server and store rider answers on amenities, passes, and AI-written essays in DynamoDB to verify AI search results.
 
 ### GIS Data Engineer & Scrum Master | Saicon (National Grid)
 
@@ -78,7 +87,7 @@ GIS Solutions Developer, Tyco Telecommunications (2007–2009) · GIS Analyst, W
 
 **Cloud Resume Challenge** — Designed and deployed an AWS-hosted portfolio application using infrastructure as code, REST APIs, DynamoDB, Lambda, API Gateway, CloudFront, and CI/CD ([witcoskitech.com](https://witcoskitech.com))
 
-**Global Ski Atlas** — Multi-tier AWS architecture: Docker/ECS pipeline for OSM → GeoParquet/PMTiles, S3 delivery, DynamoDB seed for ywiki ([globalskiatlas.com](https://globalskiatlas.com))
+**Global Ski Atlas** — Multi-tier AWS architecture for the public atlas and wiki, plus playable 3D resorts, home-server multiplayer, and a DynamoDB verification store for rider answers against AI resort facts ([globalskiatlas.com](https://globalskiatlas.com))
 
 **Vector Scope AI** — Collaborative map editing on AWS with a versioned GeoParquet lake, proposal approvals, and PMTiles for web maps ([vectorscopeai.com](https://vectorscopeai.com))
 

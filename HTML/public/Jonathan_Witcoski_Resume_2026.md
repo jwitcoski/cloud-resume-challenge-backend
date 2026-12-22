@@ -9,25 +9,26 @@ Senior GIS Developer with 15+ years building enterprise ArcGIS web applications,
 
 **GIS:** ArcGIS Enterprise, ArcGIS Online, ArcGIS Pro, ArcGIS API for JavaScript, Spatial Analyst, raster analytics  
 **Development:** Python, R, JavaScript, SQL, REST APIs, web services  
-**Data:** SQL Server, PostgreSQL/PostGIS, GeoParquet, PMTiles, spatial ETL, geospatial data formats and standards  
+**Data:** SQL Server, PostgreSQL/PostGIS, Databricks, DynamoDB, GeoParquet, PMTiles, spatial ETL, geospatial data formats and standards  
 **Cloud & ops:** AWS, Azure, Docker, Jenkins, GitLab, CI/CD
 
 ## EXPERIENCE
 
 ### Geospatial Engineer | INCATech
 
-Reston, VA | July 2026 – Present
+Merrifield, VA | July 2026 – Present
 
-- Design, build, and maintain enterprise geodatabases and geospatial workflows with ArcGIS Enterprise, Online, and Desktop for U.S. Postal Inspection Service (USPIS) missions
-- Automate spatial analysis, data validation, and ETL with Python and SQL across Oracle, SQL Server, and PostgreSQL
-- Produce web maps and visualizations, and support GIS users with troubleshooting, migrations, and documentation
+- Administer the USPIS ArcGIS Enterprise environment, including the 11.5 to 12.1 upgrade, Portal administration, and case-mapping support for investigators
+- Build a custom ArcGIS Pro add-in connected to Databricks for geocoding, proximity analysis, postal lookup, and collection-route mapping
+- Build Databricks and Python workflows for ZIP-11 assignment, reverse geocoding, and GPS queries by area and time window
+- Train USPIS staff on ArcGIS and publish investigative dashboards and Portal layers with standardized dates and ZIP filters
 
 ### Founder | Vector Scope AI LLC
 
 Remote | October 2025 – Present
 
-- Build ArcGIS-connected web tools and Python pipelines for map editing, validation, and data extraction
-- Ship Global Ski Atlas (3,000+ ski areas) as a live JavaScript web mapping demo with automated ETL
+- Operate Global Ski Atlas as a public web map, wiki, and playable 3D ski experience, with OpenStreetMap and elevation pipelines that publish GeoParquet datasets
+- Host a multiplayer ski game on a home server and collect rider answers on resort amenities, passes, and AI-written essays into a DynamoDB database used to verify AI search results
 
 ### Geographer | DRT Strategies (CDC)
 
@@ -79,7 +80,7 @@ GIS Solutions Developer, Tyco Telecommunications (2007–2009) · GIS Analyst, W
 
 ## PROJECTS
 
-**Global Ski Atlas** — Containerized GIS pipeline on AWS (Docker/ECS, GeoParquet, PMTiles, DynamoDB) + MapTiler ([globalskiatlas.com](https://globalskiatlas.com))  
+**Global Ski Atlas** — Public ski map, wiki, playable 3D resorts, and home-server multiplayer; GeoParquet pipelines plus a DynamoDB store of rider answers used to verify AI resort facts ([globalskiatlas.com](https://globalskiatlas.com))  
 **ywiki** — Cognito-authenticated Markdown wiki on Lambda and DynamoDB ([github.com/jwitcoski/ywiki](https://github.com/jwitcoski/ywiki))  
 **Cloud Resume Challenge** — AWS-hosted application with IaC, REST APIs, and CI/CD ([witcoskitech.com](https://witcoskitech.com))  
 **Learn Bosnian** — S3/CloudFront lessons with Transcribe + Bedrock speak-check ([github.com/jwitcoski/learnbosnian](https://github.com/jwitcoski/learnbosnian))
